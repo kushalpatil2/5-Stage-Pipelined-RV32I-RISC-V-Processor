@@ -1,0 +1,40 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/ALU_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/DataPath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DataPath
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/Data_Mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/EX_MEM_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EX_MEM_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/Hazard_Unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Hazard_Unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/ID_EX_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ID_EX_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/IF_ID_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IF_ID_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/Immediate.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Immediate
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/Instruction_Mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Instruction_Mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/Load_Use_Hazard.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Load_Use_Hazard
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/MEM_WB_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MEM_WB_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/MUX.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MUX
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/MUX_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MUX_4_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/PC.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/Registers.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Registers
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sources_1/new/TOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TOP
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.srcs/sim_1/new/TOP_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TOP_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivardo projs/Single_issue_pipelined/Single_issue_pipelined.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

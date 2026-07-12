@@ -1,0 +1,27 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/ALU.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/ALU_Control.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/Control.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/DataPath.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/Data_Mem.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/EX_MEM_reg.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/Hazard_Unit.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/ID_EX_reg.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/IF_ID_reg.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/Immediate.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/Instruction_Mem.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/Load_Use_Hazard.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/MEM_WB_reg.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/MUX.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/MUX_4_1.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/PC.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/Registers.v" \
+"../../../../Single_issue_pipelined.srcs/sources_1/new/TOP.v" \
+"../../../../Single_issue_pipelined.srcs/sim_1/new/TOP_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
